@@ -1,0 +1,302 @@
+{
+  "nav": {
+    "home": "Home",
+    "artists": "Artists",
+    "instruments": "Instruments",
+    "about": "About Haush",
+    "contact": "Contact"
+  },
+
+  "hero": {
+    "location": "Buenos Aires · Argentina",
+    "description": "Custom handcrafted instruments, used by professional musicians on stages across Argentina, the United States and Spain.",
+    "cta1": "View instruments",
+    "cta2": "Contact"
+  },
+
+  "footer": {
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "credit": "Digital experience by PBX Digital",
+    "description": "Handcrafted instruments from Argentina for professional musicians."
+  },
+
+  "ui": {
+    "label": "Artist",
+    "instrumentTitle": "Instrument used",
+    "noInstrument": "This artist does not currently have a listed instrument."
+  },
+  "instrumentsPage": {
+    "seo": {
+      "title": "Instruments | HAUSH GUITARS",
+      "description": "Boutique handcrafted instruments built in Argentina.",
+      "schemaName": "HAUSH GUITARS Instruments",
+      "schemaDescription": "Catalog of boutique handcrafted instruments built in Argentina."
+    },
+    "hero": {
+      "kicker": "Instruments",
+      "title": "Instruments built to last a lifetime",
+      "description": "Every HAUSH instrument is handcrafted, combining design, selected tonewoods, and a constant search for sonic identity."
+    },
+    "cta": "View instrument"
+  },
+
+  "brandStory": {
+    "kicker": "Argentine Luthier",
+    "title": "Handcrafted instruments with a unique identity",
+    "p1": "HAUSH GUITARS was founded in Buenos Aires as a lutherie workshop focused on building high-end instruments for professional musicians. Each guitar is designed and handcrafted with attention to every detail, from wood selection to final finishing.",
+    "p2": "Our instruments have been used on stages across Argentina, the United States, and Spain by top-level musicians from the rock scene.",
+
+    "stat1": "Years of experience",
+    "stat2": "Handmade",
+    "stat3": "Presence in USA and Spain",
+    "stat3Value": "International"
+  },
+
+  "indioSection": {
+    "kicker": "Real story",
+    "title": "The sound of HAUSH in the hands of Indio Solari",
+    "description": "Throughout his career, Indio Solari incorporated HAUSH instruments into his musical universe, becoming part of a key era in contemporary Argentine rock.",
+    "imgAlt1": "Indio Solari with HAUSH guitar",
+    "imgAlt2": "Indio Solari using HAUSH Guitars instruments",
+    "footnote": "An artistic connection that represents the essence of HAUSH GUITARS: instruments built to transcend the stage."
+  },
+  "finalCTA": {
+    "kicker": "HAUSH GUITARS",
+    "title": "Your next instrument starts with a conversation",
+    "description": "Every HAUSH instrument is custom-built, respecting each musician’s identity, sound, and specific needs.",
+    "ctaContact": "Contact HAUSH",
+    "ctaInstruments": "View instruments"
+  },
+
+  "artists": {
+    "section": "Artists",
+    "title": "Trusted by HAUSH",
+    "description": "Instruments used by professional musicians on stages across Argentina and the world.",
+    "cta": "View artist",
+
+    "gaspar-benegas": {
+      "band": "Guitar player for Indio Solari and Los Fundamentalistas del Aire Acondicionado and La Mono",
+      "description": "Gaspar Benegas is an Argentine rock musician, composer, and producer. He is best known as the guitarist for Los Fundamentalistas del Aire Acondicionado, the backing band of singer Indio Solari, and later for El Mister y los Marsupiales Extintos, an underground project associated with Indio Solari."
+    },
+
+    "baltasar-comotto": {
+      "band": "Guitar player for Indio Solari and Los Fundamentalistas del Aire Acondicionado",
+      "description": "Baltasar Comotto is an Argentine guitarist, composer, music producer, and multi-instrumentalist. He has built a career both as a solo artist and as a collaborator with major figures in Argentine rock, including Luis Alberto Spinetta, Andrés Calamaro, and Indio Solari."
+    },
+
+    "fernando-nale": {
+      "band": "Bass player for Indio Solari, Gustavo Cerati and Illya Kuryaki and the Valderramas",
+      "description": "Fernando Nalé is an Argentine composer and bassist. He is recognized for his work as the bassist in Gustavo Cerati’s solo band, as well as for being a member of Los Fundamentalistas del Aire Acondicionado since 2016."
+    },
+
+    "titi-lapolla": {
+      "band": "Bass player for A.N.I.M.A.L",
+      "description": "Cristian “Titi” Lapolla is an Argentine musician, best known as the bassist of the metal band A.N.I.M.A.L. (Acosados Nuestros Indios Murieron Al Luchar). He has been part of one of the group’s most significant lineups, which helped shape the metal scene in Argentina and Latin America since the 1990s, characterized by socially and politically conscious lyrics. He has also participated in different stages of the project, including its return from 2015 onward."
+    },
+
+    "marcos-sotelo": {
+      "band": "Bass player for L.A Argentinians and Pasión Redonda Tribute",
+      "description": "He is a musician based in Los Angeles, currently active in two ongoing projects. On one hand, Sawtelle, a band that revisits the essence of early 1980s classic rock while blending it with a contemporary sound and aesthetic. In this project, he works alongside Sebastián Bereciartúa (Viticus, MURO), who serves as producer and also contributes as recording engineer, guitarist, and occasional vocalist. On the other hand, he is the founder of Pasión Redonda, the only tribute band to Patricio Rey y sus Redonditos de Ricota based in the United States, where he plays bass. Through this project, he has also established a connection with Indio Solari, a central figure in Argentine rock."
+    },
+
+    "broder-bastos": {
+      "band": "Bass player for Ciro y Los Persas",
+      "description": "Broder Bastos is originally from Rio Grande do Sul and currently based in Buenos Aires, where he has been working as a bassist since the age of 16. He is the bassist for the acclaimed Argentine rock band Ciro y los Persas, with whom he has toured extensively worldwide, including a performance in Qatar during the 2022 FIFA World Cup."
+    }
+  },
+  "instrumentsSection": {
+    "section": "Instruments",
+    "title": "Handcrafted instruments",
+    "description": "Every HAUSH instrument is designed and built by hand for professional musicians.",
+    "specsTitle": "Specifications",
+    "cta": "Inquire about this instrument"
+  },
+
+  "instruments": {
+    "gb-series": {
+      "name": "GB Series",
+      "category": "Electric Guitar",
+      "specs": [
+        "Top and Back: Guayubira",
+        "Body: Paraguayan Cedar",
+        "Neck: Cancharana",
+        "Fingerboard: Ebony",
+        "Pickups: Seymour Duncan Seth Lover Humbucker Set",
+        "Bridge: Vega-Trem",
+        "Killswitch: Tesi",
+        "Tuners: Gotoh",
+        "Finish: Polyurethane",
+        "Scale Length: 25.5\"",
+        "Radius: 12\""
+      ],
+      "shortDescription": "Model inspired by Gaspar Benegas, featuring an inverted headstock, handcrafted construction, and professional-grade components.",
+      "description": "Developed in collaboration with Gaspar Benegas, the HAUSH GB Series combines high-level handcrafted construction with a distinctive visual identity defined by its inverted headstock. The selection of tonewoods and professional-grade components results in a versatile, precise instrument with strong character, designed to perform reliably in both studio and live settings."
+    },
+    "bc-series": {
+      "name": "BC Series",
+      "category": "Acoustic Guitar",
+      "specs": [
+        "Top: Mahogany",
+        "Back and Sides: Mahogany",
+        "Neck: Cancharana",
+        "Fingerboard: Ebony",
+        "Scale Length: 633 mm",
+        "Inlays: Resin",
+        "Tuners: Schaller",
+        "Bridge: Ebony",
+        "Finish: Nitrocellulose"
+      ],
+      "shortDescription": "Premium handcrafted signature instrument.",
+      "description": "Acoustic guitar designed in collaboration with Baltasar Comotto, combining traditional craftsmanship, premium materials, and meticulous attention to detail. Its warm, articulate, and dynamic voice makes it a versatile instrument for both studio recordings and live performances."
+    },
+    "ms12-series": {
+      "name": "MS12 Series",
+      "category": "Electric Bass",
+      "specs": [
+        "Body: Walnut",
+        "Neck: Maple",
+        "Fingerboard: Pau Ferro",
+        "Scale Length: 34\"",
+        "Tuners: Gotoh",
+        "Bridge: Gotoh",
+        "Pickups: Lake Pickups",
+        "Finish: Nitrocellulose"
+      ],
+      "shortDescription": "Handcrafted bass built with carefully selected tonewoods and premium components.",
+      "description": "Designed for musicians who seek performance, character, and sonic excellence. Its handcrafted construction, combined with premium materials and high-quality finishes, results in a bass that delivers outstanding definition, dynamic response, and an inspiring playing experience, both in the studio and on stage."
+    },
+    "indio-series": {
+      "name": "Indio Series",
+      "category": "Guitar",
+      "specs": [
+        "Top: Mahogany",
+        "Back and Sides: Mahogany",
+        "Neck: Cancharana",
+        "Fingerboard: Ebony",
+        "Pickguard: Ebony",
+        "Scale Length: 578 mm",
+        "Radius: 12\"",
+        "Finish: Watco Danish Oil"
+      ],
+      "shortDescription": "Handcrafted acoustic guitar with a distinctive heritage.",
+      "description": "Handcrafted and designed to deliver warmth, responsiveness, and character, this guitar holds a special place in the history of Haush Guitars. Over the years, it was used by Carlos “Indio” Solari in various musical settings, becoming part of his artistic journey. Today, it stands as a testament to a philosophy rooted in quality, dedication, and the enduring value of handcrafted instruments."
+    },
+    "grasa-de-pez-series": {
+      "name": "Grasa de Pez Series",
+      "category": "Acoustic Bass",
+      "specs": [
+        "Top: Mahogany",
+        "Back and Sides: Mahogany",
+        "Neck: Cancharana",
+        "Fingerboard: Ebony",
+        "Scale Length: 34\"",
+        "Finish: Watco Danish Oil"
+      ],
+      "shortDescription": "Professional-grade 4-string acoustic bass.",
+      "description": "This handcrafted 4-string acoustic bass was designed to deliver a warm, deep, and natural response. Its carefully selected tonewoods and meticulous construction provide excellent projection, tonal balance, and playing comfort. With its organic voice and dynamic character, it performs equally well in the studio and on stage, maintaining clarity and definition across the entire range. It has been used by Cristian “Titi” Lapolla in recording sessions and audiovisual productions, demonstrating its reliability in demanding professional environments."
+    },
+    "nb-series": {
+      "name": "NB Series",
+      "category": "Electric Bass",
+      "specs": [
+        "Top: Walnut",
+        "Body: Cancharana",
+        "Neck: Cancharana",
+        "Fretboard: Ebony",
+        "Inlays: Resin",
+        "Pickups: S. Duncan SMB-4D",
+        "Bridge: Gotoh",
+        "Tuners: Gotoh",
+        "Scale Length: 34\"",
+        "Radius: 12\"",
+        "Finish: Danish Oil Watco"
+      ],
+      "shortDescription": "Premium handcrafted 4-string electric bass.",
+      "description": "This handcrafted 4-string electric bass was built with a professional approach, combining carefully selected tonewoods and high-end hardware to deliver outstanding stability, clarity, and dynamic response. Its balanced design makes it an ideal instrument for both studio work and live performance, offering exceptional playing comfort and a distinctive voice for musicians who value quality in every detail."
+    },
+    "u-bass-series": {
+      "name": "U-Bass Series",
+      "category": "Acoustic Bass",
+      "specs": [
+        "Top: Spruce",
+        "Sides: Solid Walnut",
+        "Back: Solid Walnut",
+        "Top Bracing: Spruce",
+        "Back Bracing: Paraguayan Cedar",
+        "Neck: Cancharana",
+        "Fretboard: Ebony",
+        "Headstock Veneer: Pau Ferro",
+        "Bridge: Pau Ferro",
+        "Neck Heel / Joint: Ebony",
+        "Inlays: Sycamore",
+        "Pickguard: Ebony",
+        "Truss Rod: Dual Action",
+        "Tuners: U-Bass 2+2 Black",
+        "Nut: Nubone (Canada)",
+        "Saddle: Nubone (Canada)",
+        "Scale Length: 578 mm",
+        "Frets: 2 mm (Dressed Frets)",
+        "Finish: Nitrocellulose",
+        "Fretboard Radius: 12\"",
+        "Truss Rod Cover: Ebony",
+        "Strings: Ernie Ball",
+        "Electronics: Fishman"
+      ],
+      "shortDescription": "Premium handcrafted 4-string electric bass built for professional performance.",
+      "description": "The acoustic U-Bass, or Uke-Bass, was developed in collaboration with Broder Bastos. It features rubber strings that provide a softer playing feel while producing a warm, deep tone reminiscent of an upright bass. Equipped with an onboard preamp, it is equally suited for rehearsal spaces, studio sessions, and live performances, offering versatility without sacrificing its distinctive acoustic character."
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "About HAUSH",
+      "keywords": ["nicolás barrios", "argentine luthier", "haush guitars"]
+    },
+
+    "hero": {
+      "kicker": "About HAUSH",
+      "description": "Learn the story of HAUSH GUITARS and Nicolás Barrios.",
+      "title": "Instruments with identity, character and purpose"
+    },
+
+    "brand": {
+      "kicker": "The brand",
+      "title": "Inspired by the Haush people",
+      "imageAlt": "Haush Guitars - handcrafted boutique instrument building",
+      "paragraphs": [
+        "HAUSH GUITARS was born as a tribute to the ancient Haush people from Tierra del Fuego.",
+        "Unlike other cultures in the region, the Haush were not defined by warfare, but by a deep spiritual connection with nature, guided by the wisdom of their shamans.",
+        "Inspired by this philosophy, HAUSH GUITARS aims to build instruments with soul, where every detail has meaning and purpose.",
+        "Each guitar is handcrafted using traditional methods, with careful attention to every stage of the process.",
+        "These are unique boutique instruments designed for musicians who value not only sound, but also identity, aesthetics, and a genuine connection with their instrument."
+      ]
+    },
+
+    "luthier": {
+      "kicker": "The luthier",
+      "imageAlt": "Nicolás Barrios - HAUSH GUITARS luthier",
+      "paragraphs": [
+        "Nicolás Barrios is the luthier behind HAUSH GUITARS.",
+        "His work focuses on crafting high-end handmade instruments, combining traditional techniques with a constant search for sonic identity.",
+        "Each instrument is conceived as a unique piece, designed for professional musicians seeking character, precision, and expressive tone."
+      ]
+    }
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Let’s talk about your next instrument",
+    "description": "Every HAUSH instrument is custom-built. Share your idea and we’ll get back to you shortly.",
+    "info": "Information",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send inquiry",
+      "sending": "Sending...",
+      "success": "Message sent successfully ✔"
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "artists": "Artistas",
+    "instruments": "Instrumentos",
+    "about": "Sobre Haush",
+    "contact": "Contacto"
+  },
+
+  "hero": {
+    "location": "Buenos Aires · Argentina",
+    "description": "Instrumentos custom hechos a mano, utilizados por músicos profesionales en escenarios de Argentina, Estados Unidos y España.",
+    "cta1": "Ver instrumentos",
+    "cta2": "Contacto"
+  },
+
+ "footer": {
+  "navigation": "Navegación",
+  "contact": "Contacto",
+  "rights": "Todos los derechos reservados.",
+  "credit": "Desarrollado por PBX Digital",
+  "description": "Instrumentos artesanales argentinos para músicos profesionales."
+},
+"instrumentsPage": {
+  "seo": {
+    "title": "Instrumentos | HAUSH GUITARS",
+    "description": "Instrumentos custom construidos artesanalmente en Argentina.",
+    "schemaName": "Instrumentos HAUSH GUITARS",
+    "schemaDescription": "Catálogo de instrumentos custom construidos artesanalmente en Argentina."
+  },
+  "hero": {
+    "kicker": "Instrumentos",
+    "title": "Instrumentos construidos para durar toda una vida",
+    "description": "Cada instrumento HAUSH es construido artesanalmente, combinando diseño, materiales seleccionados y una búsqueda constante de identidad sonora."
+  },
+  "cta": "Ver instrumento"
+},
+
+  "ui": {
+    "label": "Artista",
+    "instrumentTitle": "Instrumento que utiliza",
+    "noInstrument": "Este artista no tiene instrumento listado actualmente."
+  },
+  "brandStory": {
+  "kicker": "Luthier argentino",
+  "title": "Construcción artesanal con identidad propia",
+  "p1": "HAUSH GUITARS nace en Buenos Aires como un taller de luthería enfocado en la construcción de instrumentos de alta gama para músicos profesionales. Cada guitarra es diseñada y construida a mano, cuidando cada detalle desde la selección de maderas hasta el acabado final.",
+  "p2": "Nuestros instrumentos han sido utilizados en escenarios de Argentina, Estados Unidos y España por músicos del más alto nivel del rock nacional.",
+
+  "stat1": "Años de experiencia",
+  "stat2": "Hecho a mano",
+  "stat3": "Presencia en USA y España",
+  "stat3Value": "Internacional"
+},
+
+"indioSection": {
+  "kicker": "Historia real",
+  "title": "El sonido de HAUSH en manos del Indio Solari",
+  "description": "A lo largo de su carrera, el Indio Solari incorporó instrumentos HAUSH en su universo musical, formando parte de una etapa clave del rock argentino contemporáneo.",
+  "imgAlt1": "Indio Solari con guitarra HAUSH",
+  "imgAlt2": "Indio Solari usando instrumentos HAUSH Guitars",
+  "footnote": "Un vínculo artístico que representa la esencia de HAUSH GUITARS: instrumentos construidos para trascender el escenario."
+},
+"finalCTA": {
+  "kicker": "HAUSH GUITARS",
+  "title": "Tu próximo instrumento comienza con una conversación",
+  "description": "Cada instrumento HAUSH es construido de manera personalizada, respetando la identidad, el sonido y las necesidades de cada músico.",
+  "ctaContact": "Contactar a HAUSH",
+  "ctaInstruments": "Ver instrumentos"
+},
+
+
+  "artists": {
+    "section": "Artistas",
+    "title": "Confían en HAUSH",
+    "description": "Instrumentos utilizados por músicos profesionales en escenarios de Argentina y el mundo.",
+    "cta": "Ver artista",
+
+    "gaspar-benegas": {
+      "band": "Guitarrista de Indio Solari y Los Fundamentalistas del aire acondicionado y La Mono",
+      "description": "Gaspar Benegas es un músico, compositor y productor de rock argentino. Es conocido por ser el guitarrista de Los Fundamentalistas del Aire Acondicionado, la banda de acompañamiento del cantante Indio Solari, y posteriormente El Mister y los Marsupiales Extintos, proyecto under de indio"
+    },
+
+    "baltasar-comotto": {
+      "band": "Guitarrista de Indio Solari  y Los Fundamentalistas del aire acondicionado",
+      "description": "Baltasar Comotto es un guitarrista, compositor, productor musical y multiinstrumentista argentino. Ha desarrollado una carrera tanto como músico solista como colaborador de artistas del rock argentino, entre ellos Luis Alberto Spinetta, Andrés Calamaro e Indio Solari."
+    },
+
+    "fernando-nale": {
+      "band": "Bajista de Indio Solari y Los Fundamentalistas del Aire Acondicionado, Gustavo Cerati, and Illya Kuryaki and the Valderramas",
+      "description": "Fernando Nalé es un compositor y bajista argentino. Es reconocido por su participación como bajista de la banda solista de Gustavo Cerati, además de ser miembro de Los Fundamentalistas del Aire Acondicionado desde 2016."
+    },
+
+    "titi-lapolla": {
+      "band": "Bajista de A.N.I.M.A.L",
+      "description": "Cristian 'Titi' Lapolla es un músico argentino, reconocido por ser el bajista de la banda de metal A.N.I.M.A.L. (Acosados Nuestros Indios Murieron Al Luchar). Es parte de una de las formaciones más importantes del grupo, que marcó la escena del metal en Argentina y Latinoamérica desde los años 90, con letras de fuerte contenido social y político. Además, ha participado en distintas etapas del proyecto, incluyendo su regreso a partir de 2015."
+    },
+
+    "marcos-sotelo": {
+      "band": "Bajista de L.A Argentinians and Pasión Redonda Tribute.",
+      "description": "Es un músico radicado en Los Ángeles que actualmente desarrolla dos proyectos activos. Por un lado, Sawtelle, una propuesta que recupera la esencia de las bandas clásicas de rock de principios de los años 80, combinándola con una estética y sonido contemporáneo. En este proyecto trabaja junto a Sebastián Bereciartúa (Viticus, MURO), quien se desempeña como productor artístico y también participa como ingeniero de grabación, guitarrista y ocasionalmente cantante. Por otro lado, es fundador de Pasión Redonda, la única banda tributo a Patricio Rey y sus Redonditos de Ricota con base en Estados Unidos, donde se desempeña como bajista. A través de este proyecto ha tenido la oportunidad de vincularse con el Indio Solari, figura central del rock argentino."
+    },
+
+    "broder-bastos": {
+      "band": "Bajista de Ciro y Los Persas",
+      "description": "Broder Bastos es de Rio Grande do Sul y vive en Buenos Aires, donde toca como bajista desde los 16 años. Es bajista en la reconocida banda de rock argentina Ciro Y Los Persas, habiendo realizado varias giras mundiales con el grupo, incluyendo tocar en Qatar en la Copa del Mundo de 2022."
+    }
+  },
+  "instrumentsSection": {
+    "section": "Instrumentos",
+    "title": "Construcción artesanal",
+    "description": "Cada instrumento HAUSH es diseñado y construido a mano para músicos profesionales.",
+    "specsTitle": "Especificaciones",
+    "cta": "Consultar este instrumento"
+  },
+
+  "instruments": {
+    "gb-series": {
+      "name": "GB Series",
+      "category": "Guitarra Eléctrica",
+      "specs": [
+        "Top y fondo: Guayubira",
+        "Cuerpo: Cedro Paraguayo",
+        "Mástil: Cancharana",
+        "Diapasón: Ébano",
+        "Micrófonos: Seymour Duncan Seth Lover Humbucker Set",
+        "Puente: Vega-Trem",
+        "Killswitch: Tesi",
+        "Clavijas: Gotoh",
+        "Terminación: Poliuretano",
+        "Escala: 25.5\"",
+        "Radio: 12\""
+      ],
+      "shortDescription": "Modelo inspirado en Gaspar Benegas, con inverted headstock, construcción artesanal y componentes de nivel profesional.",
+      "description": "Desarrollada junto a Gaspar Benegas, la HAUSH GB Series combina una construcción artesanal de alto nivel con una identidad visual distintiva marcada por su inverted headstock. La selección de maderas nobles y componentes profesionales da como resultado un instrumento versátil, preciso y con gran carácter, preparado para responder tanto en estudio como en escenario."
+    },
+
+    "bc-series": {
+      "name": "BC Series",
+      "category": "Guitarra acústica",
+      "specs": [
+        "Tapa: Caoba",
+        "Aros y Fondo: Caoba",
+        "Mástil: Cancharana",
+        "Diapasón: Ébano",
+        "Escala: 633 mm",
+        "Incrustaciones: Resina",
+        "Clavijas: Schaller",
+        "Puente: Ébano",
+        "Terminación: Nitrocelulosa"
+      ],
+      "shortDescription": "Acoustic guitar developed in collaboration with Baltasar Comotto.",
+      "description": "Guitarra acústica diseñada en conjunto con Baltasar Comotto, combinando tradición artesanal, materiales de primera línea y una construcción cuidada en cada detalle. Su sonido cálido, definido y dinámico la convierte en una herramienta versátil para grabaciones y presentaciones en vivo."
+    },
+    "ms12-series": {
+      "name": "MS12 Series",
+      "category": "Bajo Eléctrico",
+      "specs": [
+        "Cuerpo: Walnut",
+        "Mástil: Maple",
+        "Diapasón: Pau Ferro",
+        "Escala: 34\" ",
+        "Clavijas: Gotoh",
+        "Puente: Gotoh",
+        "Micrófonos: Lake Pickups",
+        "Terminación: Nitrocelulosa"
+      ],
+      "shortDescription": "Bajo artesanal con maderas seleccionadas y componentes premium.",
+      "description": "Instrumento desarrollado para quienes buscan rendimiento, personalidad y excelencia sonora. Su construcción artesanal, junto con la selección de materiales premium y terminaciones de alta calidad, da como resultado un bajo con gran definición, respuesta dinámica y una experiencia de ejecución inspiradora tanto en estudio como en vivo."
+    },
+    "indio-series": {
+      "name": "Indio Series",
+      "category": "Guitarra",
+      "specs": [
+        "Tapa: Caoba",
+        "Aros y Fondo: Caoba",
+        "Mástil: Cancharana",
+        "Diapasón: Ébano",
+        "Golpeador: Ébano",
+        "Escala: 578 mm",
+        "Radio: 12\"",
+        "Terminación: Watco Danish Oil"
+      ],
+      "shortDescription": "Guitarra acústica artesanal con una historia singular.",
+      "description": "Construida de manera artesanal y pensada para ofrecer calidez, respuesta y carácter, esta guitarra ocupa un lugar especial dentro de la historia de Haush Guitars. Con el paso del tiempo fue utilizada por Carlos 'Indio' Solari en diferentes contextos musicales, convirtiéndose en parte de su recorrido artístico. Hoy permanece como testimonio de una filosofía de trabajo centrada en la calidad, la dedicación y el valor de los instrumentos hechos a mano."
+    },
+    "grasa-de-pez-series": {
+      "name": "Grasa de Pez Series",
+      "category": "Bajo Acústico",
+      "specs": [
+        "Tapa: Caoba",
+        "Aros y Fondo: Caoba",
+        "Mástil: Cancharana",
+        "Diapasón: Ébano",
+        "Escala: 34\"",
+        "Terminación: Watco Danish Oil"
+      ],
+      "shortDescription": "Bajo acústico de 4 cuerdas de alto rendimiento profesional.",
+      "description": "Instrumento acústico de 4 cuerdas construido de manera artesanal, diseñado para ofrecer una respuesta cálida, profunda y natural. La selección de maderas y la construcción cuidada garantizan proyección, equilibrio tonal y comodidad en la ejecución. Su sonido orgánico y su dinámica lo hacen ideal tanto para estudio como para presentaciones en vivo, manteniendo claridad y definición en todo el registro. Ha sido utilizado por Cristian ‘Titi’ Lapolla en contextos de grabación y producciones audiovisuales, demostrando su fiabilidad en entornos profesionales exigentes."
+    },
+    "nb-series": {
+      "name": "NB Series",
+      "category": "Bajo Eléctrico",
+      "specs": [
+        "Tapa: Nogal",
+        "Cuerpo: Cancharana",
+        "Mástil: Cancharana",
+        "Diapasón: Ébano",
+        "Incrustaciones: Resina",
+        "Micrófonos: S. Duncan SMB-4D",
+        "Puente: Gotoh",
+        "Clavijas: Gotoh",
+        "Escala: 34\"",
+        "Radio: 12\"",
+        "Terminación: Danish Oil Watco"
+      ],
+      "shortDescription": "Bajo eléctrico premium de 4 cuerdas de construcción artesanal.",
+      "description": "Instrumento eléctrico de 4 cuerdas construido de manera artesanal con enfoque profesional. La selección de maderas nobles y hardware de alta gama garantiza estabilidad, claridad y una respuesta dinámica precisa. Su diseño equilibrado lo convierte en una herramienta ideal para estudio y escenario, ofreciendo comodidad en la ejecución y un sonido con identidad propia, pensado para músicos que valoran la calidad en cada detalle."
+    },
+    "u-bass-series": {
+      "name": "U-Bass Series",
+      "category": "Bajo Acústico",
+      "specs": [
+        "Tapa: Abeto",
+        "Aros: Nogal macizo",
+        "Fondo: Nogal macizo",
+        "Varetaje de tapa: Abeto",
+        "Refuerzos de fondo: Cedro Paraguayo",
+        "Mástil: Cancharana",
+        "Diapasón: Ébano",
+        "Veneer de pala: Pau Ferro",
+        "Puente: Pau Ferro",
+        "Unión de mástil / talón: Ébano",
+        "Incrustaciones: Sicomoro",
+        "Golpeador: Ébano",
+        "Truss rod: Doble acción",
+        "Clavijas: U-Bass 2+2 negras",
+        "Cejuela: Nubone (Canadá)",
+        "Saddle: Nubone (Canadá)",
+        "Escala: 578 mm",
+        "Trastes: 2 mm (nivelados)",
+        "Terminación: Nitrocelulosa",
+        "Radio de diapasón: 12\"",
+        "Cubierta del truss rod: Ébano",
+        "Cuerdas: Ernie Ball",
+        "Electrónica: Fishman"
+      ],
+      "shortDescription": "Bajo Acústico premium de 4 cuerdas de construcción artesanal.",
+      "description": "El U-bass o Uke-Bass acústico fue diseñado junto con Broder Bastos. Se construyó con cuerdas de caucho que son más suave de tocar que a su vez brindan un sonido similar a un contrabajo. Tiene un PRE para poder usarlo tanto en salas de ensayos, estudios o shows en vivo."
+    }
+  },
+  "about": {
+  "seo": {
+    "title": "Sobre HAUSH",
+    
+    "keywords": [
+      "nicolás barrios",
+      "luthier argentino",
+      "haush guitars"
+    ]
+  },
+
+  "hero": {
+    "kicker": "Sobre HAUSH",
+    "title": "Instrumentos con identidad, carácter y propósito",
+    "description": "Conocé la historia de HAUSH GUITARS y de Nicolás Barrios."
+  },
+
+  "brand": {
+    "kicker": "La marca",
+    "title": "Inspirados por el pueblo Haush",
+    "imageAlt": "Haush Guitars - Construcción artesanal de instrumentos boutique",
+    "paragraphs": [
+      "HAUSH GUITARS nace como un homenaje al antiguo pueblo Haush, originario de Tierra del Fuego.",
+      "A diferencia de otras culturas de la región, los Haush no se caracterizaban por una sociedad guerrera, sino por una profunda conexión espiritual con la naturaleza, guiados por la sabiduría de sus chamanes.",
+      "Inspirada en esta filosofía, HAUSH GUITARS busca construir instrumentos con alma, donde cada detalle tenga un propósito y una historia.",
+      "Cada guitarra es construida artesanalmente utilizando métodos tradicionales y dedicando especial atención a cada etapa del proceso.",
+      "Son instrumentos boutique únicos, diseñados para músicos que valoran no solo el sonido, sino también la identidad, la estética y la conexión genuina con su instrumento."
+    ]
+  },
+
+  "luthier": {
+    "kicker": "El luthier",
+    "imageAlt": "Nicolás Barrios - Luthier de HAUSH GUITARS",
+    "paragraphs": [
+      "Nicolás Barrios es el luthier detrás de HAUSH GUITARS.",
+      "Su trabajo se centra en la construcción artesanal de instrumentos de alta gama, combinando técnicas tradicionales con una búsqueda constante de identidad sonora.",
+      "Cada instrumento es concebido como una pieza única, pensada para músicos profesionales que buscan carácter, precisión y sensibilidad en su sonido."
+    ]
+  }
+},
+"contact": {
+  "kicker": "Contacto",
+  "title": "Hablemos sobre tu próximo instrumento",
+  "description": "Cada instrumento HAUSH es desarrollado de manera personalizada. Contanos tu idea y te respondemos a la brevedad.",
+  "info": "Información",
+  "form": {
+    "name": "Nombre",
+    "email": "Email",
+    "phone": "Teléfono",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "submit": "Enviar consulta",
+    "sending": "Enviando...",
+    "success": "Mensaje enviado correctamente ✔"
+  }
+}
+}
