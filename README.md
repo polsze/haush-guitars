@@ -1,16 +1,45 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# HAUSH GUITARS — Custom Guitar Brand Website
 
-Currently, two official plugins are available:
+Official website developed for **HAUSH GUITARS**, an Argentine brand specializing in handcrafted custom electric guitars, acoustic guitars, and bass instruments for professional musicians.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Website:** https://haushguitars.com/
 
-## React Compiler
+## 📌 About the Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A corporate website designed to showcase HAUSH GUITARS' handcrafted instruments, brand identity, and collaborations with professional musicians.
 
-## Expanding the ESLint configuration
+The platform focuses on high-quality visual presentation, product details, and creating an engaging experience for musicians interested in custom-built instruments.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Main Features
+
+- Modern, responsive, and visually focused interface.
+- Custom instrument catalog and product presentation.
+- Individual product pages with technical specifications.
+- Artist showcase and brand collaborations.
+- High-quality product imagery and visual galleries.
+- Contact forms and WhatsApp integration.
+- SEO optimization and structured metadata.
+- Responsive layouts for different screen sizes.
+
+## 🎸 Instrument Categories
+
+- Custom electric guitars.
+- Acoustic guitars.
+- Electric bass guitars.
+- Acoustic bass guitars.
+- Custom instrument series and models.
+
+## 🎯 Project Goals
+
+- Establish a strong digital presence for a premium guitar brand.
+- Showcase handcrafted instruments and their technical specifications.
+- Highlight collaborations with professional musicians.
+- Communicate the brand's identity through visual design.
+- Generate customer inquiries for custom instruments.
+
+## 👨‍💻 Development
+
+Developed by **PBX Digital**.
+
+🌐 https://pbxdigital.com.ar/
